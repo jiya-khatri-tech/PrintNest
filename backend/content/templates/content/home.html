@@ -1,0 +1,249 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Thoughtful 3D-printed objects for your home, desk, and next big idea.">
+    <title>PrintNest — Make room for better ideas</title>
+    <link rel="stylesheet" href="{% static 'content/home.css' %}">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="#top" aria-label="PrintNest home">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 40 40" fill="none">
+                        <path d="M7 17.5 20 7l13 10.5v14a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2v-14Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+                        <path d="M14 29V19h12v10M17 23h6M17 26h6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </span>
+                <span>printnest<span class="brand-period">.</span></span>
+            </a>
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="#collection">Shop</a>
+                <a href="#process">How it works</a>
+                <a href="#custom">Custom prints</a>
+            </nav>
+            <a class="header-link" href="#collection">
+                Explore the shop
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M4 10h11m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </a>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="hero section-wrap" id="top">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="eyebrow-dot"></span> A little more maker magic</p>
+                <h1>Good ideas<br>deserve to be <span>made.</span></h1>
+                <p class="hero-description">Meet the useful, playful, one-of-a-kind things you didn’t know your space was missing. Thoughtfully made, one layer at a time.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#collection">
+                        Find your next favorite
+                        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                            <path d="M4 10h11m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <a class="text-link" href="#process">Get to know us <span aria-hidden="true">↗</span></a>
+                </div>
+                <div class="hero-note">
+                    <span class="note-stars" aria-hidden="true">✳</span>
+                    <p><strong>Made for real life.</strong><br>And the little things that make it yours.</p>
+                </div>
+            </div>
+
+            <div class="hero-art" aria-label="Illustration of a 3D printer creating a coral vase">
+                <div class="art-caption"><span class="caption-pulse"></span> Your idea, taking shape</div>
+                <svg class="printer-art" viewBox="0 0 620 540" role="img" aria-labelledby="printer-title">
+                    <title id="printer-title">A 3D printer making a sculptural coral vase</title>
+                    <defs>
+                        <linearGradient id="art-bg" x1="30" y1="20" x2="570" y2="520" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#f0eee3"/>
+                            <stop offset="1" stop-color="#e0e9df"/>
+                        </linearGradient>
+                        <linearGradient id="vase" x1="264" y1="300" x2="365" y2="450" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#f18b67"/>
+                            <stop offset="1" stop-color="#d95538"/>
+                        </linearGradient>
+                    </defs>
+                    <rect width="620" height="540" rx="34" fill="url(#art-bg)"/>
+                    <circle cx="474" cy="115" r="52" fill="#f3d9b9"/>
+                    <circle cx="474" cy="115" r="34" fill="#f8eadd"/>
+                    <path d="M0 437c96-42 183-17 280 0s209 20 340-19v122H0V437Z" fill="#d5e0d4"/>
+                    <path d="M108 438c81-13 157-10 227 0 63 9 116 10 177 0" stroke="#bdcbbf" stroke-width="2" stroke-linecap="round"/>
+                    <ellipse cx="314" cy="444" rx="160" ry="15" fill="#243b3a" opacity=".08"/>
+                    <g stroke="#24413e" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M172 420V112c0-7 5-12 12-12h253c7 0 12 5 12 12v308" stroke-width="13"/>
+                        <path d="M185 116h251M201 132v258M420 132v258" stroke-width="5" opacity=".78"/>
+                        <path d="M184 391h266M191 414h252" stroke-width="9"/>
+                        <path d="M213 414v16m208-16v16" stroke-width="8"/>
+                        <path d="M240 179h140" stroke-width="5" opacity=".4"/>
+                        <path d="M299 137v48h37v-48" stroke-width="8"/>
+                        <path d="M311 185h13l-6.5 12-6.5-12Z" fill="#f18b67" stroke-width="3"/>
+                        <path d="M231 194h34" stroke-width="4" opacity=".35"/>
+                    </g>
+                    <g>
+                        <circle cx="416" cy="170" r="40" fill="#f7f4e9" stroke="#24413e" stroke-width="7"/>
+                        <circle cx="416" cy="170" r="10" fill="#e9b875"/>
+                        <path d="M416 134v25m31 11h-25m-6 36v-25m-31-11h25" stroke="#d7dfd4" stroke-width="5" stroke-linecap="round"/>
+                    </g>
+                    <path d="M304 197v72c0 12-18 17-28 25-11 9-16 24-16 42v78c0 10 8 18 18 18h76c10 0 18-8 18-18v-78c0-18-5-33-16-42-10-8-28-13-28-25v-72" fill="url(#vase)"/>
+                    <path d="M304 198h24v70c0 12 19 18 29 28 9 9 14 22 14 40v78c0 10-8 18-18 18h-37c10 0 18-8 18-18v-78c0-18-5-31-14-40-10-10-28-16-28-28v-70h12Z" fill="#bf4934" opacity=".28"/>
+                    <path d="M273 324c22 9 65 9 96 0m-99 17c27 9 68 9 102 0m-102 18c27 8 68 8 102 0m-101 18c27 8 66 8 100 0m-92 18c23 7 59 7 84 0" stroke="#ffd0b5" stroke-width="3" opacity=".5"/>
+                    <path d="M252 267h126" stroke="#24413e" stroke-width="5" stroke-linecap="round" opacity=".32"/>
+                    <path d="M196 129h12m202 0h12" stroke="#f4eee0" stroke-width="4" stroke-linecap="round"/>
+                    <circle cx="309" cy="123" r="4" fill="#e3b578"/>
+                    <circle cx="382" cy="123" r="4" fill="#e3b578"/>
+                </svg>
+                <div class="art-sticker"><span>01</span><br>made with<br>intention</div>
+            </div>
+        </section>
+
+        <section class="intro-strip" aria-label="PrintNest values">
+            <div class="section-wrap strip-inner">
+                <p>Small objects.<br><strong>Big everyday joy.</strong></p>
+                <span class="strip-divider" aria-hidden="true"></span>
+                <p>Designed with care <span aria-hidden="true">✳</span></p>
+                <p>Made one layer at a time <span aria-hidden="true">✳</span></p>
+                <p>Ready to find a home <span aria-hidden="true">✳</span></p>
+            </div>
+        </section>
+
+        <section class="collection section-wrap" id="collection">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">A good place to start</p>
+                    <h2>Objects with <em>a little extra.</em></h2>
+                </div>
+                <a class="text-link heading-link" href="#custom">Have something in mind? <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="collection-grid">
+                <article class="collection-card">
+                    <a class="product-art product-art-home" href="#custom" aria-label="Ask us about home accents">
+                        <span class="product-tag">For your space</span>
+                        <svg viewBox="0 0 280 220" fill="none" aria-hidden="true">
+                            <ellipse cx="139" cy="190" rx="77" ry="9" fill="#273b35" opacity=".09"/>
+                            <path d="M122 47h36v31c0 13 10 19 23 30 12 10 17 24 17 43v18c0 9-7 16-16 16h-84c-9 0-16-7-16-16v-18c0-19 5-33 17-43 13-11 23-17 23-30V47Z" fill="#e58a68"/>
+                            <path d="M122 47h36v31c0 13 10 19 23 30 12 10 17 24 17 43v18c0 9-7 16-16 16h-31c9 0 16-7 16-16v-18c0-19-5-33-17-43-13-11-23-17-23-30V47h-5Z" fill="#c8694e" opacity=".35"/>
+                            <path d="M121 48h38m-73 91c26 9 80 9 106 0m-106 15c26 8 80 8 106 0m-97 15c23 7 65 7 88 0" stroke="#f6c4a8" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+                            <path d="M112 48c7-8 48-8 56 0" stroke="#b65c45" stroke-width="4"/>
+                            <path d="M81 63c-7-21-2-34 7-43 8 16 11 29 4 43m91-5c1-22 10-33 22-38 2 18-1 31-15 41" stroke="#6b8a64" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <div class="card-copy">
+                        <div><p class="card-kicker">01 / Home & living</p><h3>Make yourself at home.</h3></div>
+                        <a class="round-arrow" href="#custom" aria-label="Explore home and living prints"><span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+                <article class="collection-card">
+                    <a class="product-art product-art-desk" href="#custom" aria-label="Ask us about desk essentials">
+                        <span class="product-tag">For your flow</span>
+                        <svg viewBox="0 0 280 220" fill="none" aria-hidden="true">
+                            <ellipse cx="143" cy="185" rx="83" ry="10" fill="#273b35" opacity=".1"/>
+                            <path d="M69 150h139c7 0 12 5 12 12v5H57v-5c0-7 5-12 12-12Z" fill="#54857f"/>
+                            <path d="M91 150V80c0-6 5-11 11-11h54c6 0 11 5 11 11v70" stroke="#315f5b" stroke-width="9" stroke-linecap="round"/>
+                            <path d="M105 139V84h48v55" fill="#83aaa1"/>
+                            <path d="M91 150h76" stroke="#315f5b" stroke-width="9" stroke-linecap="round"/>
+                            <rect x="177" y="106" width="31" height="44" rx="6" fill="#f2c276"/>
+                            <path d="M182 113h21M182 120h17" stroke="#fff3d4" stroke-width="3" stroke-linecap="round"/>
+                            <path d="M75 168v10m126-10v10" stroke="#315f5b" stroke-width="6" stroke-linecap="round"/>
+                            <circle cx="111" cy="95" r="4" fill="#e9f1e7"/>
+                            <path d="M111 107h36" stroke="#e9f1e7" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+                        </svg>
+                    </a>
+                    <div class="card-copy">
+                        <div><p class="card-kicker">02 / Desk & daily</p><h3>A little room to focus.</h3></div>
+                        <a class="round-arrow" href="#custom" aria-label="Explore desk and daily prints"><span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+                <article class="collection-card">
+                    <a class="product-art product-art-custom" href="#custom" aria-label="Talk to us about a custom print">
+                        <span class="product-tag">For your what-if</span>
+                        <svg viewBox="0 0 280 220" fill="none" aria-hidden="true">
+                            <ellipse cx="142" cy="188" rx="76" ry="9" fill="#273b35" opacity=".09"/>
+                            <path d="M88 106h108l-12 68c-1 7-7 12-14 12h-56c-7 0-13-5-14-12l-12-68Z" fill="#d7a956"/>
+                            <path d="M88 106h108l-4 20H92l-4-20Z" fill="#bd8d43"/>
+                            <path d="M103 137h78m-73 15h68m-63 15h58" stroke="#f1d59c" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+                            <path d="M142 108c-9-24-4-43 4-58 11 17 14 36 4 58m-4 1c-22-20-39-22-56-20 11 19 28 28 55 25m5-4c14-22 30-29 48-30-8 20-23 32-49 35" stroke="#66875f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M145 110v-45" stroke="#66875f" stroke-width="5" stroke-linecap="round"/>
+                        </svg>
+                    </a>
+                    <div class="card-copy">
+                        <div><p class="card-kicker">03 / Your imagination</p><h3>Let’s make it yours.</h3></div>
+                        <a class="round-arrow" href="#custom" aria-label="Start a custom print"><span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="process section-wrap" id="process">
+            <div class="process-intro">
+                <p class="eyebrow">From thought to thing</p>
+                <h2>Making things<br><em>feel easy.</em></h2>
+                <p>Whether you’ve spotted a favorite or dreamed up something new, we’ll help it find its way from screen to shelf.</p>
+            </div>
+            <div class="process-steps">
+                <article class="process-step">
+                    <span class="step-number">01</span>
+                    <span class="step-icon" aria-hidden="true">⌕</span>
+                    <h3>Find your spark</h3>
+                    <p>Browse the collection or bring us the start of an idea.</p>
+                </article>
+                <article class="process-step">
+                    <span class="step-number">02</span>
+                    <span class="step-icon" aria-hidden="true">✳</span>
+                    <h3>Make it yours</h3>
+                    <p>Choose a design, share a brief, and we’ll work out the details.</p>
+                </article>
+                <article class="process-step">
+                    <span class="step-number">03</span>
+                    <span class="step-icon" aria-hidden="true">⌂</span>
+                    <h3>Welcome it home</h3>
+                    <p>Your new favorite is ready for its place in your everyday.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="custom section-wrap" id="custom">
+            <div class="custom-panel">
+                <div class="custom-decoration" aria-hidden="true">
+                    <span class="decoration-orbit orbit-one"></span>
+                    <span class="decoration-orbit orbit-two"></span>
+                    <span class="decoration-spark">✳</span>
+                    <span class="decoration-dot"></span>
+                </div>
+                <div class="custom-copy">
+                    <p class="eyebrow">Your idea has a place here</p>
+                    <h2>Got a “wouldn’t it be nice if…”?</h2>
+                    <p>Tell us what you’re imagining. We love a good what-if, and we’ll help you figure out what comes next.</p>
+                    <a class="button button-light" href="#collection">
+                        Explore the collection <span aria-hidden="true">↗</span>
+                    </a>
+                </div>
+                <span class="custom-aside">LET’S MAKE<br>ROOM FOR IT.</span>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <a class="brand footer-brand" href="#top">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 40 40" fill="none">
+                        <path d="M7 17.5 20 7l13 10.5v14a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2v-14Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+                        <path d="M14 29V19h12v10M17 23h6M17 26h6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </span>
+                <span>printnest<span class="brand-period">.</span></span>
+            </a>
+            <p>Made with curiosity, one layer at a time.</p>
+            <a class="footer-top" href="#top">Back to top ↑</a>
+        </div>
+        <div class="footer-bottom"><span>© 2026 PrintNest</span><span>Make room for better ideas.</span></div>
+    </footer>
+</body>
+</html>
