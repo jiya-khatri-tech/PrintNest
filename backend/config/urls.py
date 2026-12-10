@@ -3,10 +3,12 @@ from django.conf.urls.static import static
 from django.contrib import admin
 from django.urls import path, include
 
-from content.views import home
+from content.views import home, our_story
 
 urlpatterns = [
     path('', home, name='home'),
+    path('our-story/', our_story, name='our-story'),
+    path('api/public/', include('content.urls')),
     path('admin/', admin.site.urls),
     # Uncomment each app's API route as you create its urls.py file:
     # path('api/accounts/', include('accounts.urls')),

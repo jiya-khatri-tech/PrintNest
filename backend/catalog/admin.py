@@ -19,10 +19,11 @@ class WebProductAdmin(admin.ModelAdmin):
         "collection",
         "price",
         "stock_quantity",
+        "is_featured",
         "is_active",
         "updated_at",
     )
-    list_editable = ("price", "stock_quantity", "is_active")
+    list_editable = ("price", "stock_quantity", "is_featured", "is_active")
     list_filter = ("is_active", "collection")
     list_select_related = ("collection",)
     search_fields = ("name", "sku", "slug")

@@ -1,0 +1,68 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="{{ page.summary }}">
+    <title>{{ page.title }} — PrintNest</title>
+    <link rel="stylesheet" href="{% static 'content/home.css' %}">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="/" aria-label="PrintNest home">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 40 40" fill="none">
+                        <path d="M7 17.5 20 7l13 10.5v14a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2v-14Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+                        <path d="M14 29V19h12v10M17 23h6M17 26h6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </span>
+                <span>printnest<span class="brand-period">.</span></span>
+            </a>
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="/#featured">Shop</a>
+                <a href="/our-story/" aria-current="page">Our story</a>
+            </nav>
+            <a class="header-link" href="/">
+                Back to home
+                <span aria-hidden="true">↗</span>
+            </a>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="story-hero">
+            <div class="section-wrap story-hero-inner">
+                <p class="eyebrow"><span class="eyebrow-dot"></span> A little about us</p>
+                <h1>{{ page.title|default:"Our Story" }}</h1>
+                {% if page.summary %}<p class="story-summary">{{ page.summary }}</p>{% endif %}
+                <img class="story-hero-image" src="{% static 'content/images/hero.svg' %}" alt="A 3D printer creating a coral vase">
+            </div>
+        </section>
+        <section class="story-body section-wrap">
+            <div class="story-label">
+                <span class="note-stars" aria-hidden="true">✳</span>
+                <p>Made with curiosity.<br><strong>One layer at a time.</strong></p>
+            </div>
+            <article class="story-copy">
+                {{ page.body|linebreaks }}
+                <a class="button button-primary" href="/#featured">Explore what we make <span aria-hidden="true">↗</span></a>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <a class="brand footer-brand" href="/">
+                <span class="brand-mark" aria-hidden="true">pn</span>
+                <span>printnest<span class="brand-period">.</span></span>
+            </a>
+            <p>Made with curiosity, one layer at a time.</p>
+            <a class="footer-top" href="/">Back to home ↑</a>
+        </div>
+        <div class="footer-bottom"><span>© 2026 PrintNest</span><span>Make room for better ideas.</span></div>
+    </footer>
+</body>
+</html>
