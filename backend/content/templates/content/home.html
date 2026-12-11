@@ -26,6 +26,11 @@
                 <a href="{% url 'our-story' %}">Our story</a>
                 <a href="#process">How it works</a>
                 <a href="#faq">FAQ</a>
+                {% if request.user.is_authenticated %}
+                <a href="{% url 'accounts:profile' %}">My account</a>
+                {% else %}
+                <a href="{% url 'accounts:login' %}">Sign in</a>
+                {% endif %}
             </nav>
             <a class="header-link" href="#featured">
                 Explore the shop

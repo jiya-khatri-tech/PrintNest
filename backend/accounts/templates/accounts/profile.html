@@ -1,0 +1,26 @@
+{% extends "accounts/base.html" %}
+{% block title %}My profile{% endblock %}
+{% block content %}
+<section class="account-page">
+    <div class="page-heading">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> The details that make it yours</p>
+        <h1>My <em>profile.</em></h1>
+        <p>Your account details, just as you left them.</p>
+    </div>
+    <div class="profile-card">
+        <div class="profile-avatar" aria-hidden="true">{{ request.user.get_username|first|upper }}</div>
+        <div class="profile-details">
+            <p class="card-kicker">Your account</p>
+            <h2>{{ request.user.get_full_name|default:request.user.get_username }}</h2>
+            <dl>
+                <div><dt>Username</dt><dd>{{ request.user.get_username }}</dd></div>
+                <div><dt>Email</dt><dd>{{ request.user.email|default:"Not added yet" }}</dd></div>
+            </dl>
+        </div>
+    </div>
+    <nav class="profile-shortcuts" aria-label="Account shortcuts">
+        <a href="{% url 'accounts:orders' %}"><span>My orders</span><span aria-hidden="true">↗</span></a>
+        <a href="{% url 'accounts:write-review' %}"><span>Write a review</span><span aria-hidden="true">↗</span></a>
+    </nav>
+</section>
+{% endblock %}

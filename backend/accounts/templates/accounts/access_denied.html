@@ -1,0 +1,11 @@
+{% extends "accounts/base.html" %}
+{% block title %}Access denied{% endblock %}
+{% block content %}
+<section class="message-layout">
+    <div class="message-orbit message-orbit-warm" aria-hidden="true"><span>↗</span></div>
+    <p class="eyebrow"><span class="eyebrow-dot"></span> A wrong turn</p>
+    <h1>This page is <em>out of reach.</em></h1>
+    <p class="message-copy" role="alert">You don’t have permission to view this page. If you think this is a mistake, please contact support.</p>
+    <a class="button button-primary" href="/">Back to the shop <span aria-hidden="true">↗</span></a>
+</section>
+{% endblock %}

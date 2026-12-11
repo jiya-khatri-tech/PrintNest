@@ -1,0 +1,12 @@
+{% extends "accounts/base.html" %}
+{% block title %}Session expired{% endblock %}
+{% block content %}
+<section class="message-layout">
+    <div class="message-orbit" aria-hidden="true"><span>⌂</span></div>
+    <p class="eyebrow"><span class="eyebrow-dot"></span> A little pause</p>
+    <h1>Your session has <em>expired.</em></h1>
+    <p class="message-copy">For your security, you’ve been signed out. Sign in again and we’ll get you back to the page you wanted.</p>
+    <a class="button button-primary" href="{% url 'accounts:login' %}{% if next_url %}?next={{ next_url|urlencode }}{% endif %}">Sign in again <span aria-hidden="true">→</span></a>
+    <a class="text-link message-secondary" href="/">Return to the shop <span aria-hidden="true">↗</span></a>
+</section>
+{% endblock %}

@@ -1,0 +1,37 @@
+{% extends "accounts/base.html" %}
+{% block title %}Sign in{% endblock %}
+{% block content %}
+<section class="account-layout login-layout">
+    <div class="account-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Your little corner of PrintNest</p>
+        <h1>Good to have<br>you <em>back.</em></h1>
+        <p class="account-intro">Sign in to pick up where you left off: check an order, share a review, or update your details.</p>
+        <div class="account-note"><span aria-hidden="true">✳</span><p><strong>Thoughtfully made,</strong><br>right down to the details.</p></div>
+    </div>
+    <div class="account-card login-card">
+        <div class="card-heading">
+            <span class="card-icon" aria-hidden="true">⌂</span>
+            <div><p class="card-kicker">Welcome back</p><h2>Sign in to your account</h2></div>
+        </div>
+        <form method="post" class="account-form">
+            {% csrf_token %}
+            <input type="hidden" name="next" value="{{ next_url|default:'' }}">
+            {% if form.non_field_errors %}
+            <div class="form-alert" role="alert">{{ form.non_field_errors }}</div>
+            {% endif %}
+            <div class="form-field">
+                <label for="{{ form.username.id_for_label }}">Username</label>
+                {{ form.username }}
+                {% for error in form.username.errors %}<p class="field-error">{{ error }}</p>{% endfor %}
+            </div>
+            <div class="form-field">
+                <label for="{{ form.password.id_for_label }}">Password</label>
+                {{ form.password }}
+                {% for error in form.password.errors %}<p class="field-error">{{ error }}</p>{% endfor %}
+            </div>
+            <button class="button button-primary form-submit" type="submit">Sign in <span aria-hidden="true">→</span></button>
+            <p class="form-footnote">For your security, we’ll take you back to the page you wanted after signing in.</p>
+        </form>
+    </div>
+</section>
+{% endblock %}

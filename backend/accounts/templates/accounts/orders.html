@@ -1,0 +1,33 @@
+{% extends "accounts/base.html" %}
+{% block title %}My orders{% endblock %}
+{% block content %}
+<section class="account-page">
+    <div class="page-heading">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Your PrintNest shelf</p>
+        <h1>My <em>orders.</em></h1>
+        <p>Every thoughtful little thing you’ve brought home, all in one place.</p>
+    </div>
+    {% if orders %}
+    <div class="order-list">
+        {% for order in orders %}
+        <article class="order-card">
+            <div class="order-stamp" aria-hidden="true">✳</div>
+            <div class="order-details">
+                <p class="card-kicker">Order {{ order.number }}</p>
+                <h2>{{ order.get_status_display }}</h2>
+                <p>{{ order.created_at|date:"F j, Y" }} · {{ order.items.all|length }} item{{ order.items.all|length|pluralize }}</p>
+            </div>
+            <strong class="order-total">{{ order.total }}</strong>
+        </article>
+        {% endfor %}
+    </div>
+    {% else %}
+    <div class="empty-account">
+        <span class="empty-account-icon" aria-hidden="true">⌂</span>
+        <h2>Your next favorite is waiting.</h2>
+        <p>There aren’t any orders here just yet. Find a little something made for your everyday.</p>
+        <a class="button button-primary" href="/#featured">Explore the shop <span aria-hidden="true">↗</span></a>
+    </div>
+    {% endif %}
+</section>
+{% endblock %}

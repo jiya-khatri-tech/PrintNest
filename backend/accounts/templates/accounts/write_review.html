@@ -1,0 +1,34 @@
+{% extends "accounts/base.html" %}
+{% block title %}Write a review{% endblock %}
+{% block content %}
+<section class="account-page">
+    <div class="page-heading">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Pass the good feeling on</p>
+        <h1>Write a <em>review.</em></h1>
+        <p>Your experience helps someone else find their next everyday favorite.</p>
+    </div>
+    <div class="review-products">
+        {% for product in products %}
+        <article class="review-product-card">
+            <div class="review-product-art">
+                {% if product.image %}<img src="{{ product.image.url }}" alt="{{ product.name }}">
+                {% else %}<span aria-hidden="true">✳</span>{% endif %}
+            </div>
+            <div class="review-product-copy">
+                {% if product.collection %}<p class="card-kicker">{{ product.collection.name }}</p>{% endif %}
+                <h2>{{ product.name }}</h2>
+                <p>{{ product.description|default:"Thoughtfully designed and made one layer at a time." }}</p>
+            </div>
+            <span class="review-coming-soon">Your thoughts matter</span>
+        </article>
+        {% empty %}
+        <div class="empty-account">
+            <span class="empty-account-icon" aria-hidden="true">✳</span>
+            <h2>Something lovely is taking shape.</h2>
+            <p>There aren’t any pieces to review just yet. Check back when our collection grows.</p>
+            <a class="button button-primary" href="/#featured">Explore the shop <span aria-hidden="true">↗</span></a>
+        </div>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}
